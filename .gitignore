@@ -61,3 +61,11 @@ Exemples/*.docx
 SUMMARY.md
 PRESENTATION.txt
 QUICKSTART.md
+
+# Données client : jamais dans le dépôt (classeurs réduits exceptés)
+*.xlsx
+*.xls
+*.pdf
+*.doc
+output/*.docx
+!R*daction *.xlsx
